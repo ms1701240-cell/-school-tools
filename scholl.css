@@ -1,0 +1,11 @@
+
+.card-body{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}.card-img-top {
+  max-height: 200px;   /* طول موحّد للصور */
+  object-fit: contain; /* يخلي الصورة كلها تبان بدون ما تتقطع */
+  padding: 10px;       /* مسافة حوالين الصورة لو أصغر */
+}
+
